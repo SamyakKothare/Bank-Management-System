@@ -379,7 +379,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 **Samyak Kothare**
 
 - 🎓 B.Tech CSE Student @ MIT Aurangabad
-- 💼 LinkedIn: [Samyak Kothare](https://linkedin.com/in/your-linkedin-id)
+- 💼 LinkedIn: [Samyak Kothare](https://www.linkedin.com/in/samyak-kothare/)
 - 📧 Email: your.email@example.com
 - 🐙 GitHub: [@SamyakKothare](https://github.com/SamyakKothare)
 
